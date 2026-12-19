@@ -1,5 +1,11 @@
 # PDF Research Studio
 
+## Live Demo
+
+[Launch PDF Research Studio](https://pdf-rag-chatbot-anurag.streamlit.app/)
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pdf-rag-chatbot-anurag.streamlit.app/)
+
 Upload text PDFs or English scans, read a summary of each document and ask follow-up questions with page references. The Streamlit dashboard uses FastEmbed, ChromaDB, LangChain and Groq. Choose GPT-OSS 20B or GPT-OSS 120B in the sidebar.
 
 ## Update an existing Windows installation
