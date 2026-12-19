@@ -1,0 +1,19 @@
+[
+  {"question": "When and where was Nimbus Labs founded?", "page": 1, "expected": ["2019", "Pune"]},
+  {"question": "What are the core collaboration hours?", "page": 1, "expected": ["11", "4"]},
+  {"question": "How many days of paid leave do employees get each year?", "page": 2, "expected": ["24"]},
+  {"question": "How much unused paid leave can be carried forward?", "page": 2, "expected": ["10"]},
+  {"question": "How long is paid leave for non-birthing parents?", "page": 2, "expected": ["4 weeks"]},
+  {"question": "Which days do employees work from the office?", "page": 3, "expected": ["Tuesday", "Wednesday", "Thursday"]},
+  {"question": "What is the monthly internet allowance?", "page": 3, "expected": ["1,500"]},
+  {"question": "Within how many days must expense claims be submitted?", "page": 4, "expected": ["30"]},
+  {"question": "What is the daily limit for meals on domestic business travel?", "page": 4, "expected": ["800"]},
+  {"question": "Which expenses need manager approval before spending?", "page": 4, "expected": ["10,000"]},
+  {"question": "How big is the annual learning budget?", "page": 5, "expected": ["40,000"]},
+  {"question": "How long is the probation period?", "page": 5, "expected": ["6 months"]},
+  {"question": "How quickly must a security incident be reported, and to whom?", "page": 6, "expected": ["1 hour", "security@nimbuslabs.example"]},
+  {"question": "Which password manager does the company use?", "page": 6, "expected": ["1Password"]},
+  {"question": "Who is the Head of People?", "page": 7, "expected": ["Meera Iyer"]},
+  {"question": "Does Nimbus Labs offer a gym membership?", "page": null, "expected": []},
+  {"question": "What is Nimbus Labs' annual revenue?", "page": null, "expected": []}
+]
